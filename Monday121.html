@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>signup page</title>
+        <
+        
+
+    </head>
+    <body>
+            <h1>Signup page</h1>
+            <input type="text" placeholder="firstname">
+            <input type="text" placeholder="second name">
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+         
+            <button onclick="handleSignup90()">Login</button>
+           
+            <a href="#">Forgot Password?</a>
+
+<script>
+    function handleSignup90(){
+
+        let fname = document.getElementById("firstname").value
+        let lname = document.getElementById("lastname").value
+        let uname = document.getElementById("username").value
+        let pass = document.getElementById("password").value
+        let phnum = document.getElementById("num").value
+    }
+
+    if(fname == ' '|| lname == '' || uname == '' || pass == '' || phnum == ''){
+        console.log("please fill all the details");
+    }else{
+
+        localStorage.setItem("username" , uname)
+        localStorage.setItem("password" ,pass )
+    console.log("signup succes")
+    window.location.href = "Monday221.html"
+
+    }
+</script>
+
+
+        
+    </body>
+</html>

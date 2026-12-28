@@ -1,0 +1,21 @@
+.hllo{
+    margin-left: 500px;
+    margin-top: 200px;
+    font-size: 30px;
+}
+.navss{
+    display: flex;
+    justify-content: space-around;
+    background-color: blueviolet;
+}
+
+
+
+.sides{
+    display: flex;
+    justify-content: space-around;
+    background-color: wheat;
+    height: 509px;
+    width: 145%;
+    flex-direction: column;
+}

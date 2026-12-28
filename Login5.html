@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+    <h1>Login Page</h1>
+
+    <input type="text" placeholder="UserName" id="username"/><br><br>
+    <input type="password" placeholder="Password" id="password"/><br><br>
+
+    <button onclick="handleLogin()">Login</button>
+    
+
+    <script>
+        function handleLogin(){
+            let uname = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            let storedUser = localStorage.getItem("username");
+            let storedPass = localStorage.getItem("password");
+
+            if(uname == '' || pass == ''){
+                alert("Pls fill all the details");
+            }else if(uname == storedUser && pass == storedPass){
+                alert("Login success");
+            }else{
+                alert("Invalid username or password");
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>calculator</title>
+    </head>
+    <body>
+        <h1 id="num1"></h1>
+        <h2 id="num2"></h2>
+        .<button onclick="add()">+</button>
+        .<button onclick="sub()">-</button>
+        .<button onclick="mul()">*</button>
+        .<button onclick="div()">/</button>
+        <h1 id= "answer"></h1>
+
+        <script>
+            var a = document.getElementById("num1").textContent = 10
+            var b = document.getElementById("num2").textContent = 20
+
+            function handleadd() {
+                let add = a + b
+                console.log(add);
+                Document.getElementById("answer").textContent = result;
+
+            }
+            function handlesum() {
+                let add = a - b
+                console.log(sum);
+                Document.getElementById("answer").textContent = result;
+
+            }
+            function handlemul() {
+                let add = a * b
+                console.log(mul);
+                Document.getElementById("answer").textContent = result;
+
+            }
+            function handlediv() {
+                let add = a / b
+                console.log(div);
+                Document.getElementById("answer").textContent = result;
+
+            }
+        </script>
+       </body>
+</html>

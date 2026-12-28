@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" placeholder="Enter num 1" id="number1"/>
+    <input type="text" placeholder="Enter num 2" id="number2"/>
+
+    <button onclick="handleAdd()">Add</button>
+    <button onclick="handleSub()">Sub</button>
+    <button onclick="handleMul()">Mul</button>
+    <button onclick="handleDiv()">Div</button>
+    <button onclick="handleMod()">Mod</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function handleAdd() {
+            let num1 = parseInt(document.getElementById("number1").value);
+            let num2 = parseInt(document.getElementById("number2").value);
+            document.getElementById("result").textContent = num1 + num2;
+        }
+
+        function handleSub() {
+            let num1 = parseInt(document.getElementById("number1").value);
+            let num2 = parseInt(document.getElementById("number2").value);
+            document.getElementById("result").textContent = num1 - num2;
+        }
+
+        function handleMul() {
+            let num1 = parseInt(document.getElementById("number1").value);
+            let num2 = parseInt(document.getElementById("number2").value);
+            document.getElementById("result").textContent = num1 * num2;
+        }
+
+        function handleDiv() {
+            let num1 = parseInt(document.getElementById("number1").value);
+            let num2 = parseInt(document.getElementById("number2").value);
+            document.getElementById("result").textContent = num1 / num2;
+        }
+
+        function handleMod() {
+            let num1 = parseInt(document.getElementById("number1").value);
+            let num2 = parseInt(document.getElementById("number2").value);
+            document.getElementById("result").textContent = num1 % num2;
+        }
+    </script>
+</body>
+</html>

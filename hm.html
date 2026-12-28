@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>calculator</title>
+    </head>
+    <body>
+        <h1 id="num1"></h1>
+        <h1 id="num2"></h1>
+        <h1 id="result"></h1>
+
+        .<button onclick="add()">+</button>
+        .<button onclick="sub()">-</button>
+        .<button onclick="mul()">*</button>
+        .<button onclick="div()">/</button>
+
+        <script>
+            document.getElementById("num1").textcontent = 10;
+
+            document.getElementById("num2").textcontent = 20;
+
+            function add() {
+                document.getElementById("result").textContent = 10 + 20;
+
+            }
+
+        function sub() {
+                document.getElementById("result").textContent = 10 - 20;
+            }
+
+         function mul() {
+                document.getElementById("result").textContent = 10 * 20;
+            }
+            function div() {
+                document.getElementById("result").textContent = 10 / 20;
+            }
+        </script>
+
+    </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h1 id="num1"></h1>
+
+    <button onclick="handleAdd()">Add</button>
+    <button onclick="handleSub()">Sub</button>
+
+    <h2 id="answer"></h2>
+
+    <script>
+        var a = 0;
+
+        document.getElementById("num1").textContent = a;
+
+        function handleAdd() {
+            a = a + 1;
+            console.log(a);
+            document.getElementById("answer").textContent = a;
+        }
+
+        function handleSub() {
+            a = a - 1;
+            console.log(a);
+            document.getElementById("answer").textContent = a;
+        }
+    </script>
+</body>
+</html>

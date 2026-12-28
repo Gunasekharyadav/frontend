@@ -1,0 +1,23 @@
+.leftwrap {
+  width: 50%;
+  height: 400%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #4284F3;
+  padding: 200px;
+}
+.rightwrap {
+  width: 50%;
+  height: 400%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px;
+  border-radius: 2px;
+  border: 1px solid black;
+}
+  

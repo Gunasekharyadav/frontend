@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h1>Apple (100)</h1>
+
+    <input type="text" placeholder="Enter quantity" id="number1"/>
+
+    <button onclick="handleAdd()">Add</button>
+    <button onclick="handleSub()">Sub</button>
+
+    <h2 id="answer">Total: 0</h2>
+
+    <script>
+
+        var a = 0;
+
+        function handleAdd() {
+            let num1 = document.getElementById("number1").value;
+
+            a = a + parseInt(num1) * 100;
+
+            document.getElementById("answer").textContent = "Total: " + a;
+        }
+
+        function handleSub() {
+            let num1 = document.getElementById("number1").value;
+
+            a = Math.max(0, a - parseInt(num1) * 100);
+
+            document.getElementById("answer").textContent = "Total: " + a;
+        }
+
+    </script>
+
+</body>
+</html>
